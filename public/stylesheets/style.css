@@ -1,12 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&display=swap');
 
-body {
-  padding: 0;
-  font: 14px "Nanum Pen Script", cursive;
+* {
+  font-family: "Nanum Pen Script", cursive;
   font-weight: 400;
   font-style: normal;
-}
-
-a {
-  color: #00B7FF;
 }
